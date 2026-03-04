@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Speed Sketch Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Speed Sketch Generator</h1>
+
+  <div class="controls">
+    <label>Game Mode:
+      <select id="mode">
+        <option value="normal">Normal</option>
+        <option value="chaos">Chaos Mode</option>
+        <option value="kids">Kids Mode</option>
+      </select>
+    </label>
+
+    <label>Timer:
+      <select id="timerSelect">
+        <option value="0">No Timer</option>
+        <option value="30">30 sec</option>
+        <option value="60">60 sec</option>
+        <option value="90">90 sec</option>
+      </select>
+    </label>
+
+    <label>
+      <input type="checkbox" id="soundToggle"> Sound On
+    </label>
+  </div>
+
+  <div class="prompt-box">
+    <p id="rule" class="fade">Click the button to start!</p>
+    <p id="subject" class="fade"></p>
+  </div>
+
+  <button onclick="generate()">New Prompt</button>
+
+  <div id="timerDisplay"></div>
+
+  <div class="section">
+    <h3>Custom Rules</h3>
+    <textarea id="customRules" placeholder="One rule per line..."></textarea>
+
+    <h3>Custom Subjects</h3>
+    <textarea id="customSubjects" placeholder="One subject per line..."></textarea>
+
+    <button onclick="saveCustomLists()">Save Custom Lists</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
